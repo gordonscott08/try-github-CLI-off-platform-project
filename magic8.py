@@ -1,5 +1,7 @@
 import random
 
+# This is a simple Magic 8 Ball program that gives random answers to yes/no questions
+
 name = "Joe"
 question = "Will I win the lottery?"
 answer = ""
